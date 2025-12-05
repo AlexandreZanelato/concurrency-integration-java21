@@ -1,0 +1,18 @@
+├── build.gradle
+│── src/main/java/br/com/zanelato/concurrency
+│── Main.java
+├── Runner.java
+├── config
+│   └── DataSourceFactory.java
+├── examples
+│   ├── CpuLoadGenerator.java
+│   ├── DatabaseProbe.java
+│   ├── HttpServerProbe.java
+│   ├── MillionRecordBatchDynamic.java
+│   ├── MillionRecordBatchStatic.java
+│   │   └── MillionRecordNoBatch.java
+├── model
+│   └── Payload.java
+│── util
+│   ├── StopWatch.java
+│   └── ThreadDumpUtil.java
